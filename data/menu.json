@@ -1,0 +1,63 @@
+{
+  "specialty_drinks": [
+    {
+      "name": "Menengic Kahvesi",
+      "description": "Traditional Turkish pistachio coffee - caffeine-free, nutty, and aromatic",
+      "category": "Specialty Coffee"
+    },
+    {
+      "name": "Turkish Coffee",
+      "description": "Authentic Turkish coffee, traditionally prepared",
+      "category": "Coffee"
+    },
+    {
+      "name": "Espresso",
+      "description": "Rich and bold espresso",
+      "category": "Coffee"
+    },
+    {
+      "name": "Cappuccino",
+      "description": "Classic Italian cappuccino",
+      "category": "Coffee"
+    },
+    {
+      "name": "Latte Macchiato",
+      "description": "Layered coffee with steamed milk",
+      "category": "Coffee"
+    }
+  ],
+  "tea_beverages": [
+    {
+      "name": "Turkish Tea (Çay)",
+      "description": "Traditional black tea served in tulip glass",
+      "category": "Tea"
+    },
+    {
+      "name": "Herbal Teas",
+      "description": "Selection of herbal and fruit teas",
+      "category": "Tea"
+    }
+  ],
+  "food": [
+    {
+      "name": "Turkish Breakfast",
+      "description": "Traditional Turkish breakfast with cheese, olives, honey, and bread",
+      "category": "Breakfast"
+    },
+    {
+      "name": "Börek",
+      "description": "Savory Turkish pastry with cheese or meat filling",
+      "category": "Pastries"
+    },
+    {
+      "name": "Baklava",
+      "description": "Sweet pastry with nuts and honey",
+      "category": "Desserts"
+    },
+    {
+      "name": "Turkish Delights",
+      "description": "Assorted lokum (Turkish delight)",
+      "category": "Desserts"
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "google_rating": "4.5/5",
+  "total_reviews": "10+",
+  "google_maps_link": "https://www.google.com/maps/search/?api=1&query=Cafe%20Menengic&query_place_id=ChIJU2hB8jtTqEcRGhta9vI2zNY",
+  "reviews": [
+    {
+      "author": "Berlin Coffee Lover",
+      "rating": 5,
+      "text": "Guter Kaffee - ein authentischer Ort für türkischen Kaffee und Menengic. Sehr gemütlich!",
+      "date": "2024"
+    },
+    {
+      "author": "Local Resident",
+      "rating": 5,
+      "text": "Perfect place for community meetings. Warm atmosphere and excellent service.",
+      "date": "2024"
+    },
+    {
+      "author": "Coffee Enthusiast",
+      "rating": 4,
+      "text": "Authentic Turkish coffee experience in Berlin. The Menengic coffee is unique and delicious!",
+      "date": "2024"
+    }
+  ]
+}
